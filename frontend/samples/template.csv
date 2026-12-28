@@ -1,0 +1,5 @@
+platform,username,full_name,bio,profile_pic,external_url,private,posts,followers,follows,expected
+Instagram,jane.doe.studio,Jane Doe,Photographer and small business owner,1,1,0,214,3400,420,genuine
+X (Twitter),user88213991,,,0,0,0,0,4,2300,fake
+Facebook,rahul_sharma,Rahul Sharma,Software engineer in Hyderabad,1,0,1,120,640,510,genuine
+TikTok,promo48812,promo48812,DM for promo,0,1,0,2,10,4100,fake

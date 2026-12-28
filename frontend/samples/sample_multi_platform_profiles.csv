@@ -1,0 +1,241 @@
+platform,username,full_name,bio,profile_pic,external_url,private,posts,followers,follows,expected
+Instagram,snehacricket29,Sneha Khan,Small business owner - handmade cricket goods,1,0,0,20,167,322,genuine
+Instagram,aar38553728,,,0,0,0,2,27,1813,fake
+Instagram,rohantanaka44,Tech Studio London,Software engineer. Opinions are my own.,1,1,0,488,9140,393,genuine
+Instagram,fat95411327,fat95411327,,0,0,0,1,23,3888,fake
+Instagram,sneha.silva,Sneha Silva,,1,0,0,15,46,136,genuine
+Instagram,shop13768,shop13768,Free giveaway click the link,0,1,0,1,70,4323,fake
+Instagram,snehacoding,Coding Studio London,Student @ BITS | coding,1,1,0,858,39094,425,genuine
+Instagram,john_silva3951,John39,,1,0,0,1,133,7264,fake
+Instagram,noah.tech,Noah Brown,Exploring the world through tech,1,0,0,408,229,419,genuine
+Instagram,invest_liam925,Liam 925,Follow for follow,0,1,0,3,181,4585,fake
+Instagram,rahul_smith,Rahul Smith,Sharing my books journey one post at a time,1,0,0,411,408851,514,genuine
+Instagram,aisha_rao1621,Aisha16,Follow for follow,0,0,0,7,103,5312,fake
+Instagram,arjunsharma,Arjun Sharma,Exploring the world through tech,1,0,1,104,923,962,genuine
+Instagram,fatimadasofficial7,fatimadasofficial7,Official backup account,1,0,0,4,110,1056,fake
+Instagram,emma_nguyen,Emma Nguyen,Small business owner - handmade food goods,1,0,0,21,208,377,genuine
+Instagram,invest_aarav439,Aarav 439,Follow for follow,1,1,0,2,380,3772,fake
+Instagram,meera_patel,Meera Patel,,1,0,0,12,90,373,genuine
+Instagram,forex_sophia860,Sophia 860,Follow for follow,0,1,0,13,69,3555,fake
+Instagram,noah_patel,Noah Patel,Small business owner - handmade food goods,1,0,1,135,581,337,genuine
+Instagram,oliviasilvaofficial3,oliviasilvaofficial3,,1,1,0,2,65,1669,fake
+Instagram,rohan_fitness,Rohan Iyer,"Dad, runner, fitness enthusiast",1,0,0,476,2146,837,genuine
+Instagram,aarav_tanaka4720,Aarav47,Follow for follow,1,0,0,5,87,4908,fake
+Instagram,kirangarcia34,Kiran Garcia,Software engineer. Opinions are my own.,1,0,0,443,59081,352,genuine
+Instagram,user42085090,,,0,0,1,0,12,34,fake
+Instagram,vikram_kumar,Vikram Kumar,Student @ IIT | music,1,1,0,331,215526,313,genuine
+Instagram,sophiatanakaofficial1,sophiatanakaofficial1,,1,1,0,1,58,2941,fake
+Instagram,sneha.tanaka,Sneha Tanaka,"Dad, runner, cricket enthusiast",1,0,1,291,1329,353,genuine
+Instagram,promo16417,promo16417,,0,1,0,5,1,4805,fake
+Instagram,kiran_menon5,Kiran Menon,Sharing my photography journey one post at a time,1,0,1,246,1462,372,genuine
+Instagram,emmapatelofficial7,emmapatelofficial7,,1,1,0,2,30,550,fake
+Facebook,sophiacoding,Sophia Sharma,Student @ NIT | coding,1,0,1,28,487,530,genuine
+Facebook,rohan_khan8412,Rohan84,Follow for follow,0,0,0,4,101,7267,fake
+Facebook,noahtech,Noah Smith,tech lover | Mumbai,1,0,1,42,410,557,genuine
+Facebook,deals48310,deals48310,Free giveaway click the link,0,1,0,3,16,2115,fake
+Facebook,yukimuller81,Cricket Studio Hyderabad,Small business owner - handmade cricket goods,1,1,0,1429,48974,504,genuine
+Facebook,fat85781740,,,1,0,0,2,5,5624,fake
+Facebook,aaravmenon51,Aarav Menon,Small business owner - handmade fitness goods,1,0,1,328,1026,968,genuine
+Facebook,sneha_naidu9832,Sneha98,,1,0,0,2,15,5056,fake
+Facebook,kirankumar50,Kiran Kumar,Hyderabad based music creator,1,0,0,1689,845599,352,genuine
+Facebook,deals69282,deals69282,Earn $5000/week from home!! link below,1,1,0,1,2,1025,fake
+Facebook,chen.sharma,Chen Sharma,Chennai based tech creator,1,0,0,591,1288,1061,genuine
+Facebook,invest_lucas352,Lucas 352,Investment manager - guaranteed returns,1,1,0,7,209,3689,fake
+Facebook,divyatanaka12,Coding Studio Mumbai,Exploring the world through coding,1,1,0,319,26409,345,genuine
+Facebook,forex_vikram421,Vikram 421,Earn $5000/week from home!! link below,0,1,0,4,281,2612,fake
+Facebook,lakshmi_silva,Art Studio Austin,Sharing my art journey one post at a time,1,1,0,1266,19746,507,genuine
+Facebook,liam_smith7316,Liam73,,1,0,0,7,88,2239,fake
+Facebook,ananya.muller,Coding Studio Tokyo,Small business owner - handmade coding goods,1,1,0,1370,50963,572,genuine
+Facebook,user28175073,,,0,0,1,0,9,7,fake
+Facebook,johnphotography75,John Kumar,Small business owner - handmade photography goods,1,1,0,979,38558,236,genuine
+Facebook,roh28082599,roh28082599,,0,0,0,1,22,1651,fake
+Facebook,aarav_food87,Aarav Iyer,Sharing my food journey one post at a time,1,1,0,1505,642086,628,genuine
+Facebook,snehasharmaofficial1,snehasharmaofficial1,Official backup account,1,1,0,3,31,2841,fake
+Facebook,olivia.tech,Olivia Khan,"Dad, runner, tech enthusiast",1,1,0,1680,124244,458,genuine
+Facebook,liamraoofficial9,liamraoofficial9,,1,1,0,3,98,2616,fake
+Facebook,lucas.coding,Lucas Das,"Dad, runner, coding enthusiast",1,0,0,18,133,86,genuine
+Facebook,user69866998,,,0,0,0,0,9,111,fake
+Facebook,kiran_sharma,Kiran Sharma,Sharing my books journey one post at a time,1,0,0,481,786,1061,genuine
+Facebook,user91066548,,,0,0,0,0,4,119,fake
+Facebook,johnmenon,John Menon,Sharing my art journey one post at a time,1,0,1,322,1218,615,genuine
+Facebook,chenreddyofficial3,chenreddyofficial3,Official backup account,1,1,0,3,46,1480,fake
+X (Twitter),meera_reddy,Meera Reddy,food lover | London,1,0,1,215,1343,182,genuine
+X (Twitter),chen_silva4355,Chen43,Follow for follow,0,0,0,0,11,2067,fake
+X (Twitter),mateo_smith,Mateo Smith,Software engineer. Opinions are my own.,1,0,0,276,2107,287,genuine
+X (Twitter),divya_brown4997,Divya49,Follow for follow,0,0,0,6,110,4256,fake
+X (Twitter),lakshmirao,Lakshmi Rao,Exploring the world through music,1,0,1,300,262,170,genuine
+X (Twitter),fat23102803,,,0,0,1,3,39,519,fake
+X (Twitter),arjun.smith,Arjun Smith,Exploring the world through music,1,0,1,205,293,813,genuine
+X (Twitter),sophiasinghofficial7,sophiasinghofficial7,Official backup account,1,0,0,4,42,913,fake
+X (Twitter),chen.naidu,Books Studio Hyderabad,Software engineer. Opinions are my own.,1,1,0,194,3278,326,genuine
+X (Twitter),giveaway_liam866,Liam 866,Free giveaway click the link,1,1,0,1,361,1498,fake
+X (Twitter),snehatravel6,Sneha Nguyen,Software engineer. Opinions are my own.,1,0,0,447,2162,468,genuine
+X (Twitter),invest_arjun324,Arjun 324,Investment manager - guaranteed returns,0,1,0,10,172,3473,fake
+X (Twitter),vikram_silva,Photography Studio Berlin,Software engineer. Opinions are my own.,1,1,0,765,1767,568,genuine
+X (Twitter),user62468778,,,0,0,0,0,4,103,fake
+X (Twitter),vikramsmith,Vikram Smith,Sharing my design journey one post at a time,1,0,1,233,1228,627,genuine
+X (Twitter),crypto_sophia544,Sophia 544,,1,1,0,14,172,830,fake
+X (Twitter),kiranreddy,Kiran Reddy,Student @ IIT | music,1,0,0,154,2129,983,genuine
+X (Twitter),crypto_sophia737,Sophia 737,Crypto signals 100% profit,0,1,0,14,283,5172,fake
+X (Twitter),noahfitness12,Noah Reddy,Sharing my fitness journey one post at a time,1,0,1,97,501,681,genuine
+X (Twitter),oli94047863,Olivia,,0,0,0,2,21,3865,fake
+X (Twitter),priyamenon5,Priya Menon,tech lover | Berlin,1,0,0,346,1186,784,genuine
+X (Twitter),meera_singh7505,Meera75,Follow for follow,0,0,0,2,49,5376,fake
+X (Twitter),meera.muller,Meera Muller,Tokyo based travel creator,1,0,0,114,2027,293,genuine
+X (Twitter),sophia_iyer2032,Sophia20,,1,0,0,5,98,5525,fake
+X (Twitter),vikramtech33,Vikram Das,Bengaluru based tech creator,1,0,0,530,2366,754,genuine
+X (Twitter),mateokumarofficial1,mateokumarofficial1,Official backup account,1,1,0,4,87,1851,fake
+X (Twitter),divyafood,Divya Brown,,1,0,0,17,120,198,genuine
+X (Twitter),liam_garcia5115,Liam51,Follow for follow,1,0,0,0,41,3448,fake
+X (Twitter),rahul.music,Music Studio Berlin,Student @ UCL | music,1,1,0,746,51712,494,genuine
+X (Twitter),sne27458872,,,0,0,1,3,39,1918,fake
+TikTok,fatima_khan,Fatima Khan,Small business owner - handmade food goods,1,0,0,342,2293,692,genuine
+TikTok,johnsmithofficial4,johnsmithofficial4,Official backup account,1,1,0,0,76,747,fake
+TikTok,meera_silva,Meera Silva,,1,0,0,11,49,262,genuine
+TikTok,ananya_silva9276,Ananya92,,0,0,0,6,95,3601,fake
+TikTok,lakshmi_nguyen,Lakshmi Nguyen,"Dad, runner, cricket enthusiast",1,0,0,363,987,917,genuine
+TikTok,aarav_iyer2889,Aarav28,Follow for follow,1,0,0,3,149,2443,fake
+TikTok,noahrao28,Noah Rao,Small business owner - handmade tech goods,1,0,0,372,1644,1192,genuine
+TikTok,invest_yuki315,Yuki 315,Crypto signals 100% profit,0,1,0,2,45,2577,fake
+TikTok,arjun_coding,Coding Studio Austin,Toronto based coding creator,1,1,0,924,8177,220,genuine
+TikTok,giveaway_arjun133,Arjun 133,,0,1,0,2,280,2999,fake
+TikTok,rahul.muller,Rahul Muller,books lover | Berlin,1,0,0,274,311,884,genuine
+TikTok,invest_noah146,Noah 146,Earn $5000/week from home!! link below,1,1,0,2,250,2399,fake
+TikTok,emma.yoga82,Emma Iyer,Software engineer. Opinions are my own.,1,0,0,273,1595,736,genuine
+TikTok,divya_das7081,Divya70,,1,0,0,4,45,4260,fake
+TikTok,emmasmith67,Emma Smith,Student @ VIT | fitness,1,0,1,61,948,101,genuine
+TikTok,shop42712,shop42712,Investment manager - guaranteed returns,1,1,0,3,51,3255,fake
+TikTok,aisha.coding,Aisha Nguyen,Exploring the world through coding,1,0,0,245,183,491,genuine
+TikTok,lucastanakaofficial1,lucastanakaofficial1,,1,1,0,0,7,2185,fake
+TikTok,sophia.menon,Sophia Menon,Student @ NIT | photography,1,0,0,154,333,294,genuine
+TikTok,user72438717,,,0,0,1,0,10,64,fake
+TikTok,yuki_music89,Yuki Reddy,Software engineer. Opinions are my own.,1,0,0,599,2204,892,genuine
+TikTok,crypto_priya754,Priya 754,,0,1,0,5,370,3695,fake
+TikTok,liam.rao,Photography Studio Hyderabad,Sharing my photography journey one post at a time,1,1,0,177,57967,259,genuine
+TikTok,deals85358,deals85358,,1,1,0,7,7,1079,fake
+TikTok,kiranyoga21,Yoga Studio Mumbai,Student @ IIT | yoga,1,1,0,742,5361,246,genuine
+TikTok,rahulsharmaofficial2,rahulsharmaofficial2,,1,1,0,1,34,1050,fake
+TikTok,sophiaiyer,Sophia Iyer,Sharing my cricket journey one post at a time,1,0,0,140,742,231,genuine
+TikTok,rohanbrownofficial4,rohanbrownofficial4,Official backup account,1,0,0,2,109,1866,fake
+TikTok,aishagarcia,Aisha Garcia,Student @ UCL | cricket,1,0,0,555,2305,267,genuine
+TikTok,deals13872,deals13872,Crypto signals 100% profit,1,1,0,9,65,823,fake
+LinkedIn,vikrammusic9,Vikram Garcia,Student @ IIT | music,1,0,0,529,1687,1130,genuine
+LinkedIn,aaravsharmaofficial1,aaravsharmaofficial1,,1,1,0,2,64,1353,fake
+LinkedIn,vikram_menon,Vikram Menon,,1,0,0,13,202,176,genuine
+LinkedIn,user85092899,,,0,0,0,0,11,64,fake
+LinkedIn,rahulsharma,Design Studio Tokyo,Exploring the world through design,1,1,0,652,43054,394,genuine
+LinkedIn,lakshmiiyerofficial4,lakshmiiyerofficial4,,1,1,0,1,118,1488,fake
+LinkedIn,chentravel,Chen Sharma,Sharing my travel journey one post at a time,1,0,0,105,617,762,genuine
+LinkedIn,giveaway_meera384,Meera 384,,1,1,0,7,53,2754,fake
+LinkedIn,lakshmirao,Lakshmi Rao,Exploring the world through art,1,0,0,24,102,361,genuine
+LinkedIn,vik26111201,Vikram,,0,0,1,0,28,1923,fake
+LinkedIn,ananya_books,Books Studio Hyderabad,Student @ UCL | books,1,1,0,471,53453,289,genuine
+LinkedIn,giveaway_fatima705,Fatima 705,Investment manager - guaranteed returns,1,1,0,2,285,2256,fake
+LinkedIn,fatima_cricket,Fatima Reddy,"Dad, runner, cricket enthusiast",1,0,0,380,784,847,genuine
+LinkedIn,giveaway_meera373,Meera 373,Free giveaway click the link,0,1,0,14,48,3657,fake
+LinkedIn,rohan_smith48,Rohan Smith,Small business owner - handmade design goods,1,0,0,34,1463,176,genuine
+LinkedIn,shop42076,shop42076,Earn $5000/week from home!! link below,1,1,0,4,61,3170,fake
+LinkedIn,snehamuller29,Sneha Muller,photography lover | Austin,1,0,0,48,235,677,genuine
+LinkedIn,crypto_noah931,Noah 931,Follow for follow,0,1,0,6,49,1346,fake
+LinkedIn,john_singh66,John Singh,Hyderabad based tech creator,1,0,0,514,163,326,genuine
+LinkedIn,aarav_garcia5235,Aarav52,Follow for follow,0,0,0,7,132,4455,fake
+LinkedIn,vikram_food18,Vikram Tanaka,Small business owner - handmade food goods,1,0,0,15,64,110,genuine
+LinkedIn,lia45525540,lia45525540,,0,0,1,2,6,4581,fake
+LinkedIn,noah_naidu,Noah Naidu,Exploring the world through yoga,1,0,0,269,1014,1061,genuine
+LinkedIn,arjuniyerofficial1,arjuniyerofficial1,,1,1,0,2,34,2731,fake
+LinkedIn,priya.silva,Priya Silva,Sharing my design journey one post at a time,1,0,0,294,748,897,genuine
+LinkedIn,arj61095430,Arjun,,0,0,0,1,8,7402,fake
+LinkedIn,emma_nguyen,Emma Nguyen,Sharing my food journey one post at a time,1,0,0,19,225,105,genuine
+LinkedIn,arj39472331,,,0,0,0,3,27,481,fake
+LinkedIn,chen_photography,Photography Studio Bengaluru,Exploring the world through photography,1,1,0,524,28183,330,genuine
+LinkedIn,sneha_singh8391,Sneha83,Follow for follow,1,0,0,1,92,6832,fake
+YouTube,emmacoding,Coding Studio Hyderabad,Exploring the world through coding,1,1,0,993,8705,419,genuine
+YouTube,deals14657,deals14657,DM for promo,1,1,0,9,32,2552,fake
+YouTube,aaravkumar,Aarav Kumar,Small business owner - handmade food goods,1,0,0,178,447,425,genuine
+YouTube,johnkhanofficial2,johnkhanofficial2,Official backup account,1,0,0,4,18,2245,fake
+YouTube,priya.fitness,Priya Silva,Exploring the world through fitness,1,0,1,67,1167,873,genuine
+YouTube,deals49112,deals49112,Follow for follow,1,1,0,3,47,3002,fake
+YouTube,emma.menon10,Emma Menon,photography lover | Mumbai,1,0,0,561,489,485,genuine
+YouTube,meeraiyerofficial1,meeraiyerofficial1,,1,0,0,0,36,2710,fake
+YouTube,aisha_smith,Aisha Smith,,1,0,0,13,205,340,genuine
+YouTube,deals17549,deals17549,Earn $5000/week from home!! link below,0,1,0,7,64,4486,fake
+YouTube,fatimanguyen,Fitness Studio London,Student @ VIT | fitness,1,1,0,1371,17742,244,genuine
+YouTube,fatimakhanofficial3,fatimakhanofficial3,,1,1,0,2,35,2723,fake
+YouTube,yuki.kumar,Yuki Kumar,Exploring the world through art,1,0,1,35,1262,928,genuine
+YouTube,liam_naidu8230,Liam82,Follow for follow,1,0,0,0,60,1626,fake
+YouTube,mateo_nguyen55,Tech Studio Mumbai,Student @ NIT | tech,1,1,0,802,55648,511,genuine
+YouTube,giveaway_aisha729,Aisha 729,Follow for follow,1,1,0,9,370,2886,fake
+YouTube,rohan.design32,Rohan Garcia,Exploring the world through design,1,0,0,11,180,338,genuine
+YouTube,promo55495,promo55495,Crypto signals 100% profit,1,1,0,5,30,859,fake
+YouTube,lucas.garcia85,Lucas Garcia,Berlin based cricket creator,1,0,0,489,229,788,genuine
+YouTube,user44592543,,,0,0,1,0,13,86,fake
+YouTube,olivia_travel,Olivia Naidu,Exploring the world through travel,1,0,0,42,563,660,genuine
+YouTube,arj66202502,,,0,0,0,3,38,1342,fake
+YouTube,aisha_music,Aisha Das,music lover | Berlin,1,1,0,2443,142175,776,genuine
+YouTube,liammullerofficial7,liammullerofficial7,,1,1,0,3,17,2157,fake
+YouTube,liam_muller,Liam Muller,London based art creator,1,0,0,281,2006,1175,genuine
+YouTube,john_muller8610,John86,,0,0,0,0,138,4952,fake
+YouTube,kiran_food,Kiran Rao,Small business owner - handmade food goods,1,0,0,295,360,678,genuine
+YouTube,user36657998,,,0,0,0,0,7,44,fake
+YouTube,aaravpatel,Aarav Patel,coding lover | Tokyo,1,0,1,85,639,389,genuine
+YouTube,mateo_das6302,Mateo63,Follow for follow,1,0,0,3,51,2402,fake
+Threads,priya.silva,Priya Silva,Software engineer. Opinions are my own.,1,0,0,1607,681072,399,genuine
+Threads,mateosilvaofficial9,mateosilvaofficial9,,1,1,0,4,10,1483,fake
+Threads,rohan.das,Rohan Das,Software engineer. Opinions are my own.,1,0,0,66,1987,571,genuine
+Threads,user95528477,,,0,0,0,0,13,61,fake
+Threads,rahulkhan,Rahul Khan,coding lover | Bengaluru,1,0,1,63,1091,917,genuine
+Threads,vikramgarciaofficial7,vikramgarciaofficial7,Official backup account,1,1,0,5,112,1175,fake
+Threads,chensingh86,Chen Singh,Sharing my art journey one post at a time,1,0,1,237,1144,868,genuine
+Threads,shop88950,shop88950,Investment manager - guaranteed returns,0,1,0,8,59,1775,fake
+Threads,aisha.khan,Aisha Khan,Mumbai based fitness creator,1,0,0,247,1480,589,genuine
+Threads,invest_vikram704,Vikram 704,Crypto signals 100% profit,1,1,0,7,120,4537,fake
+Threads,aaravkhan,Aarav Khan,"Dad, runner, art enthusiast",1,0,0,2155,823364,686,genuine
+Threads,user36544534,,,0,0,1,0,11,9,fake
+Threads,noah.silva,Noah Silva,Software engineer. Opinions are my own.,1,0,0,312,999,551,genuine
+Threads,fatima_garcia5562,Fatima55,,0,0,0,4,26,3342,fake
+Threads,kirantravel35,Travel Studio London,Hyderabad based travel creator,1,1,0,733,27056,132,genuine
+Threads,shop54248,shop54248,Free giveaway click the link,1,1,0,0,59,4365,fake
+Threads,rohan_cricket84,Cricket Studio Austin,Student @ BITS | cricket,1,1,0,680,14279,585,genuine
+Threads,kirantanakaofficial7,kirantanakaofficial7,Official backup account,1,1,0,4,111,1179,fake
+Threads,liam_travel,Travel Studio Bengaluru,Small business owner - handmade travel goods,1,1,0,322,9480,588,genuine
+Threads,user36020197,,,0,0,0,0,1,118,fake
+Threads,sophia.food,Sophia Sharma,Exploring the world through food,1,0,1,335,630,561,genuine
+Threads,user77162964,,,0,0,0,0,6,79,fake
+Threads,olivia.muller,Olivia Muller,Small business owner - handmade cricket goods,1,0,1,161,1450,362,genuine
+Threads,shop89197,shop89197,Investment manager - guaranteed returns,0,1,0,7,51,2697,fake
+Threads,sophiamenon24,Yoga Studio Tokyo,Student @ MIT | yoga,1,1,0,175,27602,322,genuine
+Threads,deals37374,deals37374,,1,1,0,0,45,2493,fake
+Threads,arjun.reddy,Arjun Reddy,fitness lover | Tokyo,1,1,0,1273,879150,728,genuine
+Threads,user11731882,,,0,0,1,0,14,103,fake
+Threads,mateoart,Mateo Kumar,Sharing my art journey one post at a time,1,0,0,573,2199,408,genuine
+Threads,sneha_smith4288,Sneha42,Follow for follow,1,0,0,4,79,4586,fake
+Snapchat,kirandesign,Design Studio Chennai,Student @ NIT | design,1,1,0,398,10586,458,genuine
+Snapchat,user65496240,,,0,0,1,0,3,87,fake
+Snapchat,rohan_photography,Rohan Smith,Small business owner - handmade photography goods,1,0,0,1395,281674,841,genuine
+Snapchat,sneha_garcia2642,Sneha26,,0,0,0,7,81,6080,fake
+Snapchat,noahcoding,Noah Iyer,Exploring the world through coding,1,1,0,368,705317,851,genuine
+Snapchat,mee18286649,mee18286649,,0,0,1,3,28,4872,fake
+Snapchat,johntravel,John Tanaka,Small business owner - handmade travel goods,1,0,0,545,1616,1199,genuine
+Snapchat,sophiasinghofficial1,sophiasinghofficial1,Official backup account,1,1,0,0,119,1210,fake
+Snapchat,sophianguyen45,Sophia Nguyen,Software engineer. Opinions are my own.,1,0,1,39,1469,665,genuine
+Snapchat,liamnaiduofficial6,liamnaiduofficial6,,1,0,0,2,25,674,fake
+Snapchat,rohan_das,Rohan Das,Sharing my cricket journey one post at a time,1,0,0,11,199,71,genuine
+Snapchat,meera_singh6745,Meera67,,1,0,0,6,57,6361,fake
+Snapchat,fatima_yoga57,Yoga Studio Austin,"Dad, runner, yoga enthusiast",1,1,0,522,50242,480,genuine
+Snapchat,ananyabrownofficial6,ananyabrownofficial6,Official backup account,1,0,0,5,41,2820,fake
+Snapchat,lucas_art,Lucas Tanaka,Software engineer. Opinions are my own.,1,0,1,308,371,466,genuine
+Snapchat,promo74590,promo74590,Earn $5000/week from home!! link below,1,1,0,2,29,4374,fake
+Snapchat,emma.das,Emma Das,"Dad, runner, photography enthusiast",1,0,0,2050,501306,708,genuine
+Snapchat,oli19512809,oli19512809,,0,0,0,3,28,6040,fake
+Snapchat,olivia.khan,Olivia Khan,Hyderabad based yoga creator,1,0,0,34,262,522,genuine
+Snapchat,forex_meera303,Meera 303,Follow for follow,1,1,0,4,80,2333,fake
+Snapchat,divya_silva38,Divya Silva,,1,0,0,13,111,291,genuine
+Snapchat,sneha_khan1017,Sneha10,,0,0,0,2,65,5944,fake
+Snapchat,lakshmi.patel,Lakshmi Patel,Software engineer. Opinions are my own.,1,0,0,452,1417,733,genuine
+Snapchat,kiran_das2115,Kiran21,Follow for follow,0,0,0,3,15,2073,fake
+Snapchat,rahul_tech,Tech Studio Berlin,tech lover | Bengaluru,1,1,0,1331,58280,196,genuine
+Snapchat,user60810621,,,0,0,0,0,3,51,fake
+Snapchat,mateo.books,Mateo Iyer,London based books creator,1,0,1,92,539,735,genuine
+Snapchat,emm24241782,emm24241782,,0,0,1,1,10,3604,fake
+Snapchat,sneha.music25,Music Studio Mumbai,Exploring the world through music,1,1,0,679,40403,417,genuine
+Snapchat,kiransharmaofficial7,kiransharmaofficial7,Official backup account,1,1,0,0,100,2493,fake

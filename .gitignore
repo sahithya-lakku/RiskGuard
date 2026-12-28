@@ -1,0 +1,31 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+backend/data.json
+backend/data.json.tmp
+backend/data.backup*.json
+
+# Additional Python environments
+.venv310/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env.*
+!.env.example
+
+# Dataset files - verify redistribution rights before publishing
+ml-service/data/
+# Dataset files - verify redistribution rights before publishing
+ml-service/data/

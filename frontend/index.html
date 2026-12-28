@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>RiskGuard — Fake Profile Detection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/"><span class="logo">RG</span><span>RiskGuard<small>Fake profile detection</small></span></a>
+    <nav class="tabs hidden" id="tabs" aria-label="Sections">
+      <button class="tab" data-pane="analyze">Analyze</button>
+      <button class="tab" data-pane="batch">Batch scan</button>
+      <button class="tab" data-pane="history">History</button>
+      <button class="tab" data-pane="reports">Reports</button>
+    </nav>
+    <div class="user-box" id="userBox"></div>
+  </div>
+</header>
+
+<!-- ============ Sign in / register ============ -->
+<section class="auth-screen hidden" id="authScreen">
+  <div class="card auth-card">
+    <span class="logo">RG</span>
+    <h1 id="authTitle">Sign in</h1>
+    <p id="authSub">Analyse social media profiles for fake-account risk.</p>
+    <form id="loginForm">
+      <label>Username or email <input name="identifier" required autocomplete="username" /></label>
+      <label>Password <input name="password" type="password" required autocomplete="current-password" /></label>
+      <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+      <p class="msg" id="loginMsg" role="status"></p>
+    </form>
+    <form id="registerForm" class="hidden">
+      <label>Username <input name="username" required minlength="3" maxlength="50" autocomplete="username" /></label>
+      <label>Email <input name="email" type="email" required autocomplete="email" /></label>
+      <label>Password <input name="password" type="password" required minlength="8" autocomplete="new-password" placeholder="At least 8 characters" /></label>
+      <button class="btn btn-primary btn-block" type="submit">Create analyst account</button>
+      <p class="msg" id="registerMsg" role="status"></p>
+    </form>
+    <div class="auth-switch" id="authSwitch"></div>
+    <div class="demo">Demo analyst: <code>analyst / demo123</code><br>Administrators: use the <a href="/admin">Admin portal</a>.</div>
+  </div>
+</section>
+
+<main class="container hidden" id="app">
+
+  <!-- ============ Analyze ============ -->
+  <section class="pane" id="pane-analyze">
+    <div class="page-head">
+      <div><h1>Analyze a profile</h1><p>Enter what you can see on the profile. The 11 model features are derived automatically.</p></div>
+      <div class="btn-row">
+        <button class="btn btn-secondary btn-sm" type="button" data-example="fake">Load suspicious example</button>
+        <button class="btn btn-secondary btn-sm" type="button" data-example="real">Load genuine example</button>
+      </div>
+    </div>
+    <div class="grid-2">
+      <form class="card" id="profileForm" autocomplete="off">
+        <fieldset class="form-section">
+          <legend>Account</legend>
+          <div class="fields">
+            <label>Platform <select name="platform" id="platformSelect"></select></label>
+            <label>Username <input name="username" required maxlength="100" placeholder="e.g. jane.doe" /></label>
+            <label>Full name <input name="full_name" maxlength="200" placeholder="Display name" /></label>
+            <label class="span-all">Bio / description <textarea name="bio" rows="2" maxlength="2000" placeholder="Leave empty if the profile has no bio"></textarea></label>
+          </div>
+        </fieldset>
+        <fieldset class="form-section">
+          <legend>Activity</legend>
+          <div class="fields">
+            <label>Posts <input name="posts" type="number" min="0" max="1000000000" required value="0" /></label>
+            <label>Followers <input name="followers" type="number" min="0" max="1000000000" required value="0" /></label>
+            <label>Following <input name="follows" type="number" min="0" max="1000000000" required value="0" /></label>
+          </div>
+        </fieldset>
+        <fieldset class="form-section">
+          <legend>Profile flags</legend>
+          <div class="fields">
+            <label>Profile picture <select name="profile_pic"><option value="1">Present</option><option value="0">None</option></select></label>
+            <label>Link in bio <select name="external_url"><option value="0">No</option><option value="1">Yes</option></select></label>
+            <label>Visibility <select name="private"><option value="0">Public</option><option value="1">Private</option></select></label>
+          </div>
+        </fieldset>
+        <div class="section-label">Model input — 11 features</div>
+        <div class="features" id="featurePreview"></div>
+        <button class="btn btn-primary btn-block" style="margin-top:16px" type="submit" id="analyzeBtn">Analyze profile</button>
+      </form>
+
+      <div class="card" id="resultCard">
+        <div class="result-empty" id="result">
+          <div class="ring"></div>
+          <div><b style="color:var(--text)">No result yet</b><br>Run an analysis to see the risk score, verdict and evidence.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Batch ============ -->
+  <section class="pane" id="pane-batch">
+    <div class="page-head">
+      <div><h1>Batch scan</h1><p>Score many profiles at once from a CSV file — any platform, up to 500 rows per file.</p></div>
+      <div class="btn-row">
+        <a class="btn btn-secondary btn-sm" href="/samples/template.csv" download>Download template</a>
+        <button class="btn btn-secondary btn-sm" type="button" id="loadSample">Load sample: 240 profiles · 8 platforms</button>
+      </div>
+    </div>
+    <div class="card">
+      <label class="dropzone" id="dropzone">
+        <input type="file" id="csvFile" accept=".csv,text/csv" class="sr-only" />
+        <b>Drop a CSV here or click to choose</b><br>
+        <span class="small">Columns: platform, username, full_name, bio, profile_pic, external_url, private, posts, followers, follows (optional: expected). Kaggle dataset-format files are accepted too.</span>
+      </label>
+      <div class="btn-row" style="margin-top:14px;justify-content:space-between">
+        <span class="muted small" id="batchInfo">No file loaded.</span>
+        <button class="btn btn-primary" id="runBatch" disabled>Run batch scan</button>
+      </div>
+    </div>
+    <div id="batchResult"></div>
+  </section>
+
+  <!-- ============ History ============ -->
+  <section class="pane" id="pane-history">
+    <div class="page-head">
+      <div><h1>History</h1><p>Profiles analysed in your workspace.</p></div>
+      <button class="btn btn-secondary btn-sm" id="refreshHistory">Refresh</button>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="card">
+      <div class="toolbar">
+        <input class="grow" id="historySearch" placeholder="Search username…" />
+        <select id="historyPlatform"><option value="">All platforms</option></select>
+        <div class="seg" id="historySort"><button data-sort="newest" class="active">Newest</button><button data-sort="risk">Highest risk</button></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Profile</th><th>Platform</th><th>Score</th><th>Level</th><th>Verdict</th><th>Analysed</th></tr></thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Reports ============ -->
+  <section class="pane" id="pane-reports">
+    <div class="page-head">
+      <div><h1>Reports</h1><p>Profiles scoring 75+ are reported automatically. You can also file a manual report.</p></div>
+    </div>
+    <form class="card" id="reportForm">
+      <div class="card-head"><div><h3>Manual report</h3><p>Flag an account for admin review without a full scan.</p></div></div>
+      <div class="fields">
+        <label>Platform <select name="platform" id="reportPlatform"></select></label>
+        <label>Username <input name="username" required maxlength="100" /></label>
+        <label>Reason <input name="reason" required maxlength="500" placeholder="Spam, impersonation, scam links…" /></label>
+      </div>
+      <div class="btn-row" style="margin-top:12px;justify-content:flex-end"><button class="btn btn-primary" type="submit">Submit report</button></div>
+    </form>
+    <div class="card">
+      <div class="card-head"><h3>Report queue</h3><span class="chip" id="reportsCount"></span></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>#</th><th>Profile</th><th>Risk</th><th>Reason</th><th>Status</th><th>Filed</th></tr></thead>
+          <tbody id="reportsBody"></tbody>
+        </table>
+      </div>
+      <p class="note">Only administrators can change report status — via the <a href="/admin">Admin portal</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">RiskGuard · Random Forest trained on the Kaggle Fake Instagram Profile Dataset · 11 features</footer>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="/common.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

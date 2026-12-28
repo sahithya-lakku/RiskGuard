@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>RiskGuard Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+<!-- ============ Admin login ============ -->
+<section class="auth-screen" id="loginScreen" style="min-height:100vh">
+  <div class="card auth-card">
+    <span class="logo">RG</span>
+    <h1>Admin portal</h1>
+    <p>Sign in with an administrator account to manage the review queue.</p>
+    <form id="adminLogin">
+      <label>Admin username or email <input name="identifier" required autocomplete="username" /></label>
+      <label>Password <input name="password" type="password" required autocomplete="current-password" /></label>
+      <button class="btn btn-primary btn-block" type="submit">Sign in to admin</button>
+      <p class="msg" id="adminMsg" role="status"></p>
+    </form>
+    <div class="demo">Demo admin: <code>admin / admin123</code> (development only)<br>Not an admin? Go to the <a href="/">analyst app</a>.</div>
+  </div>
+</section>
+
+<!-- ============ Dashboard ============ -->
+<div class="admin-shell hidden" id="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/admin"><span class="logo">RG</span><span>RiskGuard<small>Admin</small></span></a>
+    <button class="side-link" data-view="overview">Overview</button>
+    <button class="side-link" data-view="queue">Risk queue <span class="count hidden" id="queueCount"></span></button>
+    <button class="side-link" data-view="reports">Reports <span class="count hidden" id="pendingCount"></span></button>
+    <button class="side-link" data-view="users">Users</button>
+    <button class="side-link" data-view="model">Model</button>
+    <div class="spacer"></div>
+    <a class="side-link" href="/">Analyst app ↗</a>
+    <div class="user-box" style="margin:8px 4px 0" id="adminUser"></div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="container">
+
+      <!-- Overview -->
+      <section class="pane" id="view-overview">
+        <div class="page-head"><div><h1>Overview</h1><p>All profiles analysed across every analyst and platform.</p></div><button class="btn btn-secondary btn-sm" data-refresh>Refresh</button></div>
+        <div class="stats" id="kpis"></div>
+        <div class="grid-2-even">
+          <div class="card">
+            <div class="card-head"><div><h3>Risk distribution</h3><p>Profiles by risk level</p></div></div>
+            <div class="stack" id="levelBar"></div>
+            <div class="legend" id="levelLegend"></div>
+            <div class="section-label">Report status</div>
+            <div id="statusBars"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><div><h3>Highest-risk profiles</h3><p>Top of the review queue</p></div><button class="btn btn-ghost btn-sm" data-goto="queue">View all →</button></div>
+            <div class="table-wrap"><table><tbody id="topRisk"></tbody></table></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head"><div><h3>By platform</h3><p>Coverage across social networks</p></div></div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Platform</th><th>Profiles</th><th style="width:34%">Flagged fake</th><th>High risk</th><th>Avg score</th></tr></thead>
+            <tbody id="platformTable"></tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <!-- Risk queue -->
+      <section class="pane" id="view-queue">
+        <div class="page-head"><div><h1>Risk queue</h1><p>Every analysed profile, highest risk score first.</p></div><button class="btn btn-secondary btn-sm" data-refresh>Refresh</button></div>
+        <div class="card">
+          <div class="toolbar">
+            <input class="grow" id="qSearch" placeholder="Search username or name…" />
+            <select id="qLevel">
+              <option value="">All levels</option>
+              <option value="Critical,High" selected>High + Critical</option>
+              <option value="Critical">Critical</option><option value="High">High</option>
+              <option value="Medium">Medium</option><option value="Low">Low</option>
+            </select>
+            <select id="qPlatform"><option value="">All platforms</option></select>
+            <select id="qSort"><option value="risk">Highest risk first</option><option value="newest">Newest first</option></select>
+          </div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Profile</th><th>Platform</th><th>Score</th><th>Level</th><th>Top signal</th><th>Analyst</th><th>Analysed</th></tr></thead>
+            <tbody id="queueBody"></tbody>
+          </table></div>
+          <div class="pager"><span id="qInfo"></span><div class="btn-row"><button class="btn btn-secondary btn-sm" id="qPrev">Previous</button><button class="btn btn-secondary btn-sm" id="qNext">Next</button></div></div>
+        </div>
+      </section>
+
+      <!-- Reports -->
+      <section class="pane" id="view-reports">
+        <div class="page-head"><div><h1>Reports</h1><p>Open reports first, then highest risk score.</p></div><button class="btn btn-secondary btn-sm" data-refresh>Refresh</button></div>
+        <div class="card">
+          <div class="toolbar"><select id="rStatus"><option value="">All statuses</option></select><span class="muted small" id="rInfo"></span></div>
+          <div class="table-wrap"><table>
+            <thead><tr><th>#</th><th>Profile</th><th>Risk</th><th>Reason</th><th>Source</th><th>Filed</th><th>Status</th></tr></thead>
+            <tbody id="reportsBody"></tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <!-- Users -->
+      <section class="pane" id="view-users">
+        <div class="page-head"><div><h1>Users</h1><p>Manage analyst and administrator accounts.</p></div></div>
+        <form class="card" id="newUser">
+          <div class="card-head"><h3>Add user</h3></div>
+          <div class="fields" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+            <label>Username <input name="username" required minlength="3" maxlength="50" /></label>
+            <label>Email <input name="email" type="email" required /></label>
+            <label>Password <input name="password" type="password" required minlength="8" autocomplete="new-password" /></label>
+            <label>Role <select name="role"><option value="analyst">Analyst</option><option value="admin">Admin</option><option value="user">User</option></select></label>
+          </div>
+          <div class="btn-row" style="justify-content:flex-end;margin-top:12px"><button class="btn btn-primary" type="submit">Create user</button></div>
+        </form>
+        <div class="card">
+          <div class="table-wrap"><table>
+            <thead><tr><th>User</th><th>Role</th><th>Analyses</th><th>Created</th><th></th></tr></thead>
+            <tbody id="usersBody"></tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <!-- Model -->
+      <section class="pane" id="view-model">
+        <div class="page-head"><div><h1>Model</h1><p>Training data, evaluation and feature importance.</p></div></div>
+        <div id="modelInfo"></div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<div class="drawer-bg hidden" id="drawerBg"></div>
+<aside class="drawer hidden" id="drawer" aria-modal="true" role="dialog"></aside>
+<div class="confirm-bg hidden" id="confirmBg">
+  <section class="confirm-dialog" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmText">
+    <div class="confirm-icon" id="confirmIcon">!</div>
+    <div class="confirm-copy">
+      <h2 id="confirmTitle">Confirm action</h2>
+      <p id="confirmText"></p>
+    </div>
+    <div class="confirm-actions">
+      <button class="btn btn-secondary" id="confirmCancel" type="button">Cancel</button>
+      <button class="btn btn-danger" id="confirmAccept" type="button">Confirm</button>
+    </div>
+  </section>
+</div>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="/common.js"></script>
+<script src="/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+{
+  "dataset": "Fake Instagram Profile Dataset (Kaggle: rajumavinmar/fake-instagram-profile-dataset)",
+  "trained_at": "2026-11-18T05:16:08+00:00",
+  "algorithm": "RandomForestClassifier(n_estimators=300, min_samples_leaf=2, class_weight=balanced)",
+  "features": [
+    "profile pic",
+    "nums/length username",
+    "fullname words",
+    "nums/length fullname",
+    "name==username",
+    "description length",
+    "external URL",
+    "private",
+    "#posts",
+    "#followers",
+    "#follows"
+  ],
+  "rows_raw": 5000,
+  "rows_after_dedup": 4934,
+  "rows_after_profile_debias": 9866,
+  "profile_picture_distribution": {
+    "0": {
+      "0": 43,
+      "1": 1928
+    },
+    "1": {
+      "0": 2433,
+      "1": 530
+    }
+  },
+  "class_balance": {
+    "0": 4952,
+    "1": 4914
+  },
+  "cv_f1_mean": 0.9921,
+  "cv_f1_std": 0.0015,
+  "test_split": {
+    "rows": 1974,
+    "accuracy": 0.9914,
+    "precision": 0.9909,
+    "recall": 0.9919,
+    "f1": 0.9914,
+    "roc_auc": 0.9998,
+    "confusion_matrix": {
+      "tn": 982,
+      "fp": 9,
+      "fn": 8,
+      "tp": 975
+    }
+  },
+  "external_holdout": {
+    "rows": 120,
+    "accuracy": 0.95,
+    "precision": 0.9219,
+    "recall": 0.9833,
+    "f1": 0.9516,
+    "roc_auc": 0.9861,
+    "confusion_matrix": {
+      "tn": 55,
+      "fp": 5,
+      "fn": 1,
+      "tp": 59
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "#posts",
+      "importance": 0.262
+    },
+    {
+      "feature": "#followers",
+      "importance": 0.262
+    },
+    {
+      "feature": "nums/length username",
+      "importance": 0.2023
+    },
+    {
+      "feature": "description length",
+      "importance": 0.1216
+    },
+    {
+      "feature": "#follows",
+      "importance": 0.0935
+    },
+    {
+      "feature": "fullname words",
+      "importance": 0.0322
+    },
+    {
+      "feature": "nums/length fullname",
+      "importance": 0.0157
+    },
+    {
+      "feature": "private",
+      "importance": 0.0077
+    },
+    {
+      "feature": "external URL",
+      "importance": 0.0021
+    },
+    {
+      "feature": "profile pic",
+      "importance": 0.0007
+    },
+    {
+      "feature": "name==username",
+      "importance": 0.0002
+    }
+  ]
+}
