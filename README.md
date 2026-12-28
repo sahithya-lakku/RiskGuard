@@ -21,9 +21,9 @@ Explainable risk scoring for fake social-media profiles, with automated reportin
 | # | Feature | How it is obtained |
 |---|---|---|
 | 1 | `profile_pic` | Entered: picture present (1) or not (0) |
-| 2 | `nums_length_username` | Derived: digits Ã· length of the username |
+| 2 | `nums_length_username` | Derived: digits / length of the username |
 | 3 | `fullname_words` | Derived: number of words in the full name |
-| 4 | `nums_length_fullname` | Derived: digits Ã· length of the full name |
+| 4 | `nums_length_fullname` | Derived: digits / length of the full name |
 | 5 | `name_eq_username` | Derived: full name equals the username |
 | 6 | `description_length` | Derived: character count of the bio |
 | 7 | `external_url` | Entered: link in the bio |
