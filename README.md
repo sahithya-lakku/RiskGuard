@@ -1,8 +1,8 @@
-# RiskGuard â€” Social Media Fake Profile Detection
+# RiskGuard — Social Media Fake Profile Detection
 
 Explainable risk scoring for fake social-media profiles, with automated reporting and an admin review dashboard.
 
-**Stack:** Python/Flask + scikit-learn (ML service) Â· Node.js/Express (API, auth, static frontend) Â· HTML/CSS/JS (frontend) Â· JSON file store.
+**Stack:** Python / Flask + scikit-learn (ML service) | Node.js / Express (API, authentication, static frontend) | HTML / CSS / JavaScript (frontend) | JSON file store
 
 ## Dataset and model
 
@@ -36,7 +36,9 @@ The backend computes the derived features (`backend/features.js`), so the UI for
 
 ### Risk levels
 
-Low â‰¤ 30 Â· Medium â‰¤ 60 Â· High â‰¤ 80 Â· Critical > 80. A score of **75 or more** creates a Pending report automatically.
+Low: 0-30 | Medium: 31-60 | High: 61-80 | Critical: Above 80
+
+A score of **75 or more** automatically creates a report with Pending status.
 
 ## Features
 
@@ -108,15 +110,15 @@ Latest results:
 | Multi-platform sample (8 platforms) | 240 | 96.7% | 99.1% | 94.2% |
 | Real holdout (Instagram) | 120 | 91.7% | 93.1% | 90.0% |
 
-Accuracy per platform on the sample ranges from 90% (Snapchat) to 100% (Facebook, X, YouTube). In the UI, open **Batch scan â†’ Load sample** to run the same test.
+Accuracy per platform on the sample ranges from 90% (Snapchat) to 100% (Facebook, X, YouTube). In the UI, open **Batch Scan > Load Sample** to run the same test.
 
 ## API
 
 | Method | Path | Auth | Purpose |
 |---|---|---|---|
-| POST | `/api/auth/login` | â€” | Sign in to the analyst app |
-| POST | `/api/auth/admin/login` | â€” | Admin portal sign-in (admins only) |
-| POST | `/api/auth/register` | â€” | Create an analyst account |
+| POST | `/api/auth/login` | - | Sign in to the analyst app |
+| POST | `/api/auth/admin/login` | - | Admin portal sign-in (admins only) |
+| POST | `/api/auth/register` | - | Create an analyst account |
 | POST | `/api/analyze` | any user | Score one raw profile |
 | POST | `/api/analyze/batch` | any user | Score up to 500 profiles `{profiles:[...]}` |
 | GET | `/api/profiles`, `/api/reports`, `/api/stats` | any user | Workspace data |
